@@ -78,12 +78,6 @@ Create the required database and table in MySQL and import the dataset before ru
 ```text
 http://localhost:8080/UberRideAnalytics/dashboard.jsp
 ```
-
-## Author
-**Muskan Kushwaha**
-
-B.Tech – Computer Science and Engineering
-
 ## Project Screenshots
 
 ### Main Dashboard
@@ -100,3 +94,9 @@ B.Tech – Computer Science and Engineering
 
 ### Ride Activity Heatmap
 ![Ride Activity Heatmap](screenshots/ride-activity-heatmap.jpeg)
+
+
+## Author
+**Muskan Kushwaha**
+
+B.Tech – Computer Science and Engineering
