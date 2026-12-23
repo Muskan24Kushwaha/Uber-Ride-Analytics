@@ -83,3 +83,20 @@ http://localhost:8080/UberRideAnalytics/dashboard.jsp
 **Muskan Kushwaha**
 
 B.Tech – Computer Science and Engineering
+
+## Project Screenshots
+
+### Main Dashboard
+![Uber Dashboard](screenshots/dashboard.jpeg)
+
+### Monthly Ride Analysis
+![Monthly Analysis](screenshots/monthly-analysis.jpeg)
+
+### Purpose Analysis
+![Purpose Analysis](screenshots/purpose-analysis.jpeg)
+
+### Category Analysis
+![Category Analysis](screenshots/category-analysis.jpeg)
+
+### Ride Activity Heatmap
+![Ride Activity Heatmap](screenshots/ride-activity-heatmap.jpeg)
