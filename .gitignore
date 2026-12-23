@@ -1,0 +1,14 @@
+# Eclipse files
+.settings/
+.classpath
+.project
+
+# Compiled files
+build/
+*.class
+
+# Logs
+*.log
+
+# Environment variables
+.env
