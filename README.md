@@ -80,6 +80,6 @@ http://localhost:8080/UberRideAnalytics/dashboard.jsp
 ```
 
 ## Author
-*Muskan Kushwaha*
+**Muskan Kushwaha**
 
 B.Tech – Computer Science and Engineering
